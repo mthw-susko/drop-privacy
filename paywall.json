@@ -1,0 +1,18 @@
+{
+  "onboarding": {
+    "headline": "Go deeper with Drop+",
+    "subline": "The daily ritual is free, forever. Drop+ is for going further."
+  },
+  "habit": {
+    "headline": "Your taste is taking shape",
+    "subline": "Unlock everything Drop has learned about you."
+  },
+  "benefits": [
+    "3 swaps a day instead of 1",
+    "Explore 3 genres at once",
+    "Your full taste profile",
+    "Export your listening journal"
+  ],
+  "highlightedProductID": "com.mthwsus.drop.plus.annual",
+  "showLifetime": true
+}
