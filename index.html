@@ -43,6 +43,9 @@
   }
   p { color: var(--text2); margin-bottom: 14px; font-size: 15.5px; }
   p strong { color: var(--text); font-weight: 600; }
+  ul { color: var(--text2); font-size: 15.5px; margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  li strong { color: var(--text); font-weight: 600; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
   .lead {
@@ -59,7 +62,7 @@
 <body>
 <main>
   <h1><span class="mark" aria-hidden="true"></span>DROP — Privacy Policy</h1>
-  <p class="updated">Last updated: July 9, 2026</p>
+  <p class="updated">Last updated: July 26, 2026</p>
 
   <p class="lead">DROP is a music journaling app. It has no accounts, no sign-up, and no
   servers of its own. Your journal, your notes, and your listening history never leave
@@ -90,6 +93,20 @@
   or any account identifier. They are standard web requests, subject to
   <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> and
   <a href="https://www.last.fm/legal/privacy">Last.fm's privacy policy</a> respectively.</p>
+
+  <p>DROP also talks to <a href="https://stats.fm">stats.fm</a>, a separate free service,
+  in two situations, both optional and both limited to what the feature needs.</p>
+  <ul>
+    <li><strong>If you import your listening</strong>, DROP reads the public profile of
+    the username you type, once, to learn your top artists. The results are kept on your
+    device, and the username itself is not stored.</li>
+    <li><strong>If you set Spotify as your music service</strong>, DROP looks up the title
+    of the album it is about to show you, so the "Open in Spotify" button can take you
+    straight to that album instead of to a search page. That lookup sends an album title
+    and nothing else: no username, no identity, no listening history.</li>
+  </ul>
+  <p>Both are standard web requests, subject to
+  <a href="https://stats.fm/privacy">stats.fm's privacy policy</a>.</p>
 
   <h2>Analytics</h2>
   <p>DROP sends anonymous usage events to
