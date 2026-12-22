@@ -29,9 +29,12 @@ jobs:
       # working file and stop discovery for everyone.
       - name: Check it against Apple
         run: |
+          # Retries cover dropped connections and server errors. A rejected key
+          # (401 or 403) is a real answer and fails straight away.
           code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 \
+            --retry 4 --retry-delay 5 --retry-all-errors \
             -H "Authorization: Bearer $(jq -r .token "$RUNNER_TEMP/token.json")" \
-            "https://api.music.apple.com/v1/catalog/us/artists/657515/view/similar-artists?limit=1")
+            "https://api.music.apple.com/v1/catalog/us/artists/657515/view/similar-artists?limit=1") || true
           echo "Apple answered $code"
           test "$code" = 200
 
