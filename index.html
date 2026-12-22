@@ -62,7 +62,7 @@
 <body>
 <main>
   <h1><span class="mark" aria-hidden="true"></span>DROP — Privacy Policy</h1>
-  <p class="updated">Last updated: July 26, 2026</p>
+  <p class="updated">Last updated: December 22, 2026</p>
 
   <p class="lead">DROP is a music journaling app. It has no accounts, no sign-up, and no
   servers of its own. Your journal, your notes, and your listening history never leave
@@ -87,12 +87,23 @@
   you name by hand.</p>
 
   <h2>What leaves your device</h2>
-  <p>To find albums, DROP makes catalog queries to Apple's iTunes/Apple Music catalog
-  and to the Last.fm API (for similar artists and genre tags). These queries contain
-  artist names, album names, or genre terms — never your identity, your full journal,
-  or any account identifier. They are standard web requests, subject to
-  <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> and
-  <a href="https://www.last.fm/legal/privacy">Last.fm's privacy policy</a> respectively.</p>
+  <p>To find albums and similar artists, DROP makes catalog queries to Apple's
+  iTunes/Apple Music catalog. These queries contain artist names, album names, genre
+  terms, or Apple's catalog numbers for artists and albums — never your identity, your
+  full journal, or any account identifier. They are standard web requests, subject to
+  <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+  <p><strong>Versions before 1.2.9</strong> also send artist names, album names, and
+  genre terms to the Last.fm API to look up similar artists and genre tags, subject to
+  <a href="https://www.last.fm/legal/privacy">Last.fm's privacy policy</a>. Version 1.2.9
+  and later do not contact Last.fm. Updating DROP stops those requests.</p>
+
+  <p>DROP also downloads small public files that we host on GitHub Pages: app settings
+  and, from version 1.2.9, the access token used for Apple's catalog. These downloads
+  send nothing about you or your music. Like any website, GitHub can see the IP address
+  a request comes from, subject to
+  <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's
+  privacy statement</a>.</p>
 
   <p>DROP also talks to <a href="https://stats.fm">stats.fm</a>, a separate free service,
   in two situations, both optional and both limited to what the feature needs.</p>
